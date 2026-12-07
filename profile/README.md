@@ -1,4 +1,4 @@
-![ورشة البرمجة | Warshet Barmaga](profile/banner.jpg)
+![ورشة البرمجة | Warshet Barmaga](banner.jpg)
 
 ورشة برمجة بالعربي: كورس DevOps و DevSecOps من الصفر، لابات تفاعلية، وتمارين أسبوعية.
 

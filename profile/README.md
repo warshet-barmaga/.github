@@ -1,4 +1,4 @@
-![ورشة البرمجة | Warshet Barmaga](https://yt3.googleusercontent.com/nCQEicJ7LqR08kddyYVw3nKCTqaXdLLb2aG5akuT_L-LT3qs3maVFGW6nWnMWOgeshBSSH0o=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+![ورشة البرمجة | Warshet Barmaga](profile/banner.jpg)
 
 ورشة برمجة بالعربي: كورس DevOps و DevSecOps من الصفر، لابات تفاعلية، وتمارين أسبوعية.
 

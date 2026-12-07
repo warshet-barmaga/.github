@@ -1,4 +1,4 @@
-# ورشة البرمجة | Warshet Barmaga
+![ورشة البرمجة | Warshet Barmaga](profile/banner.png)
 
 ورشة برمجة بالعربي: كورس DevOps و DevSecOps من الصفر، لابات تفاعلية، وتمارين أسبوعية.
 
@@ -25,3 +25,4 @@
 ## المساهمة
 
 لو لقيت غلطة في شرح أو في كود، افتح Issue في الريبو المعني. أي تصحيح بيوصل لأصحاب الكورس على طول.
+<img width="2560" height="1440" alt="16-banner" src="https://github.com/user-attachments/assets/bcf6a1d2-cc01-4846-9c68-0a2cfdbab6cc" />
